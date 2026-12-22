@@ -1,0 +1,1 @@
+import{p as e}from"./ai-CdfW1lVJ.js";var t=function(t){return new Proxy({},{get(n,r){if(typeof r!=`symbol`)throw new e(`\`${t}.${r}\` is not available in this environment; it needs a Node.js-compatible runtime`)}})}(`path`);export{t as path};
