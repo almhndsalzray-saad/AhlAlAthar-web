@@ -1,0 +1,1 @@
+var e=null;async function t(){e||=fetch(new URL(`data/usul.json`,document.baseURI)).then(e=>{if(!e.ok)throw Error(`usul `+e.status);return e.json()});try{return await e}catch(t){throw e=null,t}}var n=(e,t)=>{let n=e.books[t.b];return`${n.author} (ت ${n.died}هـ)، «${n.title}»، ص${t.p}`};export{t as n,n as t};
