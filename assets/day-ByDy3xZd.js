@@ -1,0 +1,1 @@
+var e=(e=new Date)=>Math.floor((e.getTime()-e.getTimezoneOffset()*6e4)/864e5);export{e as t};
